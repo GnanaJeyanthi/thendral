@@ -1,4 +1,8 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
-// base "./" lets the built site work on GitHub Pages sub-paths
-export default defineConfig({ plugins: [react()], base: "./" });
+
+// Base path configured for GitHub Pages project site: https://gnanajeyanthi.github.io/thendral/
+export default defineConfig({
+  plugins: [react()],
+  base: "/thendral/",
+});
