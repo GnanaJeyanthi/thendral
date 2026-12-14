@@ -1,0 +1,11 @@
+{
+  "name": "Thendral Organics",
+  "short_name": "Thendral",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8F1E5",
+  "theme_color": "#B96845",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

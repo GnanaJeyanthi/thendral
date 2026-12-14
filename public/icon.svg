@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Thendral Organics">
+  <rect width="512" height="512" rx="108" fill="#B96845"/>
+  <path d="M256 104c-72 44-112 114-104 192 68 8 128-30 158-92 18-38 16-72-54-100z" fill="#F8F1E5"/>
+  <path d="M256 136c-5 92-7 180-4 270" stroke="#3D3028" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <path d="M256 238c34-26 68-38 104-34-10 52-44 88-104 96z" fill="#D8B98A"/>
+</svg>
